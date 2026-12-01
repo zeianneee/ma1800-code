@@ -1,0 +1,17 @@
+
+body { 
+
+background-color: black;
+}
+
+
+h1 { 
+text-align: center;
+margin-top: 350px;
+font-family: monospace;
+}
+
+a { 
+color:lime; 
+text-decoration: none;
+} 
