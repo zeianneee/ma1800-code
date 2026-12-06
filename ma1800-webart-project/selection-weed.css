@@ -1,0 +1,31 @@
+.moving {
+
+   position: relative;
+   animation: move 5s linear infinite;
+
+}
+
+@keyframes move {
+
+   0% {
+      top: 0%;
+      left: 50%;
+   }
+
+
+   25% {
+      top: 65%;
+      left: 0%;
+   }
+
+   50% {
+      top: 65%;
+      left: 75%;
+   }
+
+   100% {
+      top: 0%;
+      left: 50%;
+   }
+
+}
